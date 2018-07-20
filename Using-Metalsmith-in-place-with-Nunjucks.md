@@ -102,9 +102,9 @@ metalsmith(__dirname)
 ````
 In our build file we don't explicitly require Nunjucks, rather Metalsmith-in-place loads the jstransformer-nunjucks plugin. We access the Nunjucks environment via the engineOptions option.
 
+For a comparison of various Metalsmith-in-place/Metalsmith-layouts and Nunjucks build processes see [this blogpost](http://www.glinka.co/blog/metalsmith-layouts-nunjucks/)
+
 ## Note on Paths
-Files from the src folder are transformed by Metalsmith into an object and thus are read from memory and not from disk. It means that Nunjucks cannot resolve relative paths inside of this folder. That's why the _extends_ tag in _src/index.njk_ must have an absolute path: `./layouts/layout.njk`
+Files located in the src folder are transformed by Metalsmith into an object and thus are read from memory and not from disk. It means that Nunjucks cannot resolve relative paths inside of this folder. That's why the _extends_ tag in _src/index.njk_ must have an absolute path: `./layouts/layout.njk`
 
 Files outside the src folder are not transformed by Metalsmith and thus are read from disk. In this case, Nunjucks can resolve relative paths. That's why the include tag in _layouts/layout.njk_ has a relative path 'partials/footer.njk'.
-
-For a comparison of various Metalsmith-in-place/Metalsmith-layouts and Nunjucks build processes see [this blogpost](http://www.glinka.co/blog/metalsmith-layouts-nunjucks/)
