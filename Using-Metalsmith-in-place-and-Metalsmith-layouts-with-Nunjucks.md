@@ -110,3 +110,5 @@ metalsmith(__dirname)
     });
 ````
 In our build file we don't explicitly require Markdown nor Nunjucks, rather Metalsmith-in-place and Metalsmith-layouts load the respective jstransformer plugin. We access the Nunjucks environment via the engineOptions option.
+
+For a comparison of various Metalsmith-in-place/Metalsmith-layouts and Nunjucks build processes see [this blogpost](http://www.glinka.co/blog/metalsmith-layouts-nunjucks/)
