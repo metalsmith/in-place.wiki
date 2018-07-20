@@ -8,14 +8,14 @@ Consider the following example:
 
 ### Example File System
 
--src
+- src
   - index.njk
--layouts
+- layouts
   - layout.njk
   - partials
     - footer.njk
     - header.njk
--build.js
+- build.js
 
 Using Metalsmith-in-place with Nunjucks requires that we place Nunjucks syntax in the source files.
 
