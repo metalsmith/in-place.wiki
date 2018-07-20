@@ -43,7 +43,7 @@ filter_test: I should have dashes between words
 {% endblock %}
 ````
 
-In _index.njk_ we inherit the base template `layout.njk` and then define the content of the block _body_. Note that we use the absolute file path in the Nunjucks extends tag. (See "Note on Paths" below)
+In _index.njk_ we inherit the base template `layout.njk` and then define the content of the block _body_. Note that we use an absolute file path in the Nunjucks extends tag. (See "Note on Paths" below)
 
 ### layouts/layout.njk
 
