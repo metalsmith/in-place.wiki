@@ -101,3 +101,5 @@ metalsmith(__dirname)
     });
 ````
 In our build file we don't explicitly require Nunjucks, rather Metalsmith-in-place loads the jstransformer-nunjucks plugin. We access the Nunjucks environment via the engineOptions option.
+
+For a comparison of various Metalsmith-in-place/Metalsmith-layouts and Nunjucks build processes see [this blogpost](http://www.glinka.co/blog/metalsmith-layouts-nunjucks/)
