@@ -6,4 +6,4 @@ Metalsmith-in-place can be used for anything. In some cases, using metalsmith-la
 
 # Use Cases
 
-[Using Metalsmith-in-place with Nunjucks]()
+[Using Metalsmith-in-place with Nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Using-Metalsmith-in-place-with-Nunjucks)
