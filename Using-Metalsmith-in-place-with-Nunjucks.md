@@ -8,9 +8,9 @@ Consider the following example:
 
 ### Example File System
 
-src
+-src
   - index.njk
-layouts
+-layouts
   - layout.njk
   - partials
     - footer.njk
