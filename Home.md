@@ -6,6 +6,10 @@ A common way of using them would be to use metalsmith-in-place to render your ma
 
 # Use Cases
 
+[Basic example with markdown](https://github.com/metalsmith/metalsmith-in-place/wiki/Basic-example-with-markdown)
+
+A lot of people prefer to write their content in markdown instead of directly in html. This example shows you how to transform markdown to html.
+
 [Using Metalsmith-in-place and Metalsmith-layouts with Nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Using-Metalsmith-in-place-and-Metalsmith-layouts-with-Nunjucks)
 
 [Using Metalsmith-in-place with Nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Using-Metalsmith-in-place-with-Nunjucks)
