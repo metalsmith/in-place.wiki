@@ -34,7 +34,6 @@ We'll create a metalsmith.json configuration file and a file for metalsmith-in-p
 
 ```markdown
 ## A title
-
 A paragraph of text here, with a [link](http://www.page.com).
 ```
 
@@ -51,6 +50,6 @@ Which will output the following file:
 `./build/index.html`
 
 ```html
-<h1>This is a variable, defined in the file's frontmatter</h1>
-<p>Some text here.</p>
+<h2>A title</h2>
+<p>A paragraph of text here, with a <a href="http://www.page.com">link</a>.</p>
 ```
