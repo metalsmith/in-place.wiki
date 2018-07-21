@@ -1,5 +1,3 @@
-# The difference between metalsmith-layouts and metalsmith-in-place
-
 Simply put, layouts is a easy way to wrap your source files in a template. The other plugin, metalsmith-in-place, just renders the content in your source files.
 
 A common way of using them would be to use metalsmith-in-place to render your markdown source files to html, and then to use metalsmith-layouts to wrap the result in a common base template.
