@@ -1,4 +1,4 @@
-Instead of using metalsmith-layouts for template inheritance, it's also possible to use a language that supports inheritance directly with metalsmith-in-place.
+Instead of using metalsmith-layouts for template inheritance, it's also possible to use a language that supports inheritance directly with metalsmith-in-place. In this case we'll use [nunjucks](https://mozilla.github.io/nunjucks/), a powerful templating language that's easy to use and supported by mozilla.
 
 ## Install metalsmith and metalsmith-in-place:
 
@@ -33,10 +33,37 @@ We'll create a metalsmith.json configuration file and a file for metalsmith-in-p
 `./src/index.njk`
 
 ```nunjucks
-{% extends "base.html" %}
+{% extends "./templates/base.njk" %}
 
-<h1>{{ title }}</h1>
-<p>Some text here</p>
+{% block body %}
+  <h1>Post title</h1>
+  <p>Some text here</p>
+{% endblock %}
+```
+
+The `{% extends %}` tag tells nunjucks that this template extends the `base.njk` template. The `{% block body %}` tag defines some content that will be put in that block in the `base.njk` template.
+
+`./templates/base.njk`
+
+```nunjucks
+<!doctype html>
+<html>
+  <head>
+    <title>My blog</title>
+  </head>
+  <body>
+    {% block body %}{% endblock %}
+    {% include "./partials/footer.njk" %}
+  </body>
+</html>
+```
+
+As you see, we're also including a partial, called `footer.njk`, just to show how that would work with nunjucks:
+
+`./templates/partials/footer.njk`
+
+```nunjucks
+<footer>Copyright and such</footer>
 ```
 
 ## Build
@@ -52,12 +79,19 @@ Which will output the following file:
 `./build/index.html`
 
 ```html
-<h1>This is a variable, defined in the file's frontmatter</h1>
-<p>Some text here</p>
+<!doctype html>
+<html>
+  <head>
+    <title>My blog</title>
+  </head>
+  <body>
+    <h1>Post title</h1>
+    <p>Some text here</p>
+    <footer>Copyright and such</footer>
+  </body>
+</html>
 ```
 
-The biggest thing I learned when using only in-place was to use the extends tag in the source file to apply a template file and then to use a file path that points to the working directory. Once I understood that I was “over the hurdle”. I think we should add that back.
+An important gotcha in using the extends tags with nunjucks: files located in the `src` folder are transformed by metalsmith into an object, and thus are read from memory and not from disk when processed by nunjucks. This means that nunjucks cannot resolve relative paths for files in the `src` folder as it doesn't know where they are on disk. That's why the `extends` tag in `./src/index.njk` must be relative to the root of the project: `./templates/base.njk`, so that nunjucks can find the base template.
 
-Files located in the src folder are transformed by Metalsmith into an object and thus are read from memory and not from disk. It means that Nunjucks cannot resolve relative paths inside of this folder. That's why the _extends_ tag in _src/index.njk_ must have a path that allows Nunjucks to find the file: `./layouts/layout.njk`. In this case `./` is the directory in which build.js is located in.
-
-Files located outside the src folder are not transformed by Metalsmith and thus are read from disk. In this case, Nunjucks can resolve relative paths. That's why the include tag in _layouts/layout.njk_ has a relative path `partials/footer.njk`.
+Files located outside the `src` folder are not stored in memory by metalsmith and thus nunjucks can resolve relative paths for those files. That's why the include tag in `./templates/base.njk` is relative to the `base.njk` file: `./partials/footer.njk`.
