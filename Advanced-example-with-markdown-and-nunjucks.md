@@ -84,7 +84,4 @@ Which will output the following file:
 </html>
 ```
 
-
-
-
-
+For more in-depth examples of various metalsmith-in-place, metalsmith-layouts and nunjucks build processes, see [this blogpost](http://www.glinka.co/blog/metalsmith-layouts-nunjucks/) by Werner Glinka.
