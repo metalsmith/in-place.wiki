@@ -19,3 +19,7 @@ You might prefer using handlebars instead of nunjucks to do your templating. Thi
 [Advanced example with markdown and nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Advanced-example-with-markdown-and-nunjucks)
 
 This example demonstrates a common way of building a blog with metalsmith. It uses metalsmith-in-place to render your markdown source files to html, and then applies metalsmith-layouts to wrap the result in a common base template.
+
+[Advanced example with nunjucks template inheritance](https://github.com/metalsmith/metalsmith-in-place/wiki/Advanced-example-with-nunjucks-template-inheritance)
+
+If you want to skip metalsmith-layouts, and just directly use a language that supports inheritance, you can do so with metalsmith-in-place. In this case we'll show you how to do so with nunjucks.
