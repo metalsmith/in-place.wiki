@@ -35,7 +35,7 @@ We'll create a metalsmith.json configuration file and a file for metalsmith-in-p
 ```nunjucks
 ---
 body_title: "Post title"
-___
+---
 
 {% extends "./templates/base.njk" %}
 
