@@ -1,4 +1,6 @@
-To help you to get started with metalsmith templating, we've created a collection of examples that demonstrate common use-cases. Feel free to contribute new examples or update existing ones. To help newcomers, please keep the examples as simple and clear as possible, and try to stick to the existing style. If anything is unclear, feel free to let us know in our [slack channel](http://metalsmith-slack.herokuapp.com/) so we can improve it!
+To help you to get started with metalsmith templating, we've created a collection of examples that demonstrate common use-cases. The examples are written for the latest major versions of metalsmith-in-place and metalsmith-layouts.
+
+Feel free to contribute new examples or update existing ones. To help newcomers, please keep the examples as simple and clear as possible, and try to stick to the existing style. If anything is unclear, feel free to let us know in our [slack channel](http://metalsmith-slack.herokuapp.com/) so we can improve it!
 
 # Examples
 
