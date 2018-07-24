@@ -6,7 +6,9 @@ To help you to get started with metalsmith templating, we've created a collectio
 
 A lot of people prefer to write their content in markdown instead of directly in html. This example shows you how to use metalsmith-in-place to transform markdown to html.
 
-[Using Metalsmith-in-place and Metalsmith-layouts with Nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Using-Metalsmith-in-place-and-Metalsmith-layouts-with-Nunjucks)
+[Basic example with nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Basic-example-with-nunjucks)
+
+Another common use-case is using a templating engine to render variables in your html. This example shows you how you'd use nunjucks to achieve this.
 
 [Using Metalsmith-in-place with Nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Using-Metalsmith-in-place-with-Nunjucks)
 
