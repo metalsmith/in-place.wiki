@@ -12,7 +12,7 @@ A lot of people prefer to write their content in markdown instead of directly in
 
 Another common use-case is using a templating engine to render variables in your html. This example shows you how you'd use nunjucks to achieve this.
 
-[Using Metalsmith-in-place with Nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Using-Metalsmith-in-place-with-Nunjucks)
+[Advanced example with markdown and nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Advanced-example-with-markdown-and-nunjucks)
 
 Using markdown posts with a nunjucks template
 
