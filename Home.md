@@ -12,6 +12,10 @@ A lot of people prefer to write their content in markdown instead of directly in
 
 Another common use-case is using a templating engine to render variables in your html. This example shows you how you'd use nunjucks to achieve this.
 
+[Basic example with handlebars](https://github.com/metalsmith/metalsmith-in-place/wiki/Basic-example-with-handlebars)
+
+You might prefer using handlebars instead of nunjucks to do your templating. This example shows you how to do so with metalsmith-in-place.
+
 [Advanced example with markdown and nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Advanced-example-with-markdown-and-nunjucks)
 
 This example demonstrates a common way of building a blog with metalsmith. It uses metalsmith-in-place to render your markdown source files to html, and then applies metalsmith-layouts to wrap the result in a common base template.
