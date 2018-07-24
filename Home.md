@@ -14,6 +14,4 @@ Another common use-case is using a templating engine to render variables in your
 
 [Advanced example with markdown and nunjucks](https://github.com/metalsmith/metalsmith-in-place/wiki/Advanced-example-with-markdown-and-nunjucks)
 
-Using markdown posts with a nunjucks template
-
-A common way of building a blog with metalsmith would be to use metalsmith-in-place to render your markdown source files to html, and then to use metalsmith-layouts to wrap the result in a common base template. (explain difference a bit:  It is common to use both metalsmith-layouts and metalsmith-in-place to generate a static site with metalsmith. Simply put, metalsmith-layouts is a easy way to wrap your source files in a template. The other plugin, metalsmith-in-place, just renders the content in your source files.)
+This example demonstrates a common way of building a blog with metalsmith. It uses metalsmith-in-place to render your markdown source files to html, and then applies metalsmith-layouts to wrap the result in a common base template.
