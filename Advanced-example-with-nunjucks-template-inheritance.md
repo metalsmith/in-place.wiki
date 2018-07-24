@@ -33,10 +33,14 @@ We'll create a metalsmith.json configuration file and a file for metalsmith-in-p
 `./src/index.njk`
 
 ```nunjucks
+---
+body_title: "Post title"
+___
+
 {% extends "./templates/base.njk" %}
 
 {% block body %}
-  <h1>Post title</h1>
+  <h1>{{ body_title }}</h1>
   <p>Some text here</p>
 {% endblock %}
 ```
