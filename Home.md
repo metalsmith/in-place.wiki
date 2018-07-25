@@ -27,3 +27,7 @@ This example shows how to use engine options to configure the underlying jstrans
 [Advanced example with nunjucks template inheritance](https://github.com/metalsmith/metalsmith-in-place/wiki/Advanced-example-with-nunjucks-template-inheritance)
 
 If you want to skip metalsmith-layouts, and just directly use a language that supports inheritance, you can do so with metalsmith-in-place. In this case we'll show you how to do so with nunjucks.
+
+[Advanced example with custom nunjucks filter](https://github.com/metalsmith/metalsmith-in-place/wiki/Advanced-example-with-custom-nunjucks-filter)
+
+Nunjucks already comes with a lot of built-in filters, but maybe you want to create your own. This example shows you how to add your own filters with metalsmith-in-place.
