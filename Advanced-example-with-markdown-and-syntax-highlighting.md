@@ -37,7 +37,7 @@ metalsmith(__dirname)
   });
 ```
 
-As you can see, we're setting the `engineOptions` option for metalsmith-in-place. `engineOptions` will be passed on to the jstransformers we're using, which in this case is `jstransformer-marked`. We're using the [code highlighting example from the marked documentation](https://marked.js.org/#/USING_ADVANCED.md).
+As you can see, we're setting the `engineOptions` option for metalsmith-in-place. The `engineOptions` will be passed on to the jstransformers we're using, which in this case is `jstransformer-marked`. We're using the [code highlighting example from the marked documentation](https://marked.js.org/#/USING_ADVANCED.md).
 
 `./src/index.md`
 
@@ -49,8 +49,6 @@ const variable = "value"
 console.log(variable);
 ```
 ````
-
-The file above contains the code that we want to highlight.
 
 ## Build
 
