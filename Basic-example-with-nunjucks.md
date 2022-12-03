@@ -1,9 +1,9 @@
-If you want to render nunjucks templating syntax in your source files you'll need to use metalsmith-in-place. Since metalsmith-in-place uses the file extension to select the appropriate jstransformer, all the files that we want to render with nunjucks must have a .njk extension.
+If you want to render nunjucks templating syntax in your source files you'll need to use @metalsmith/in-place. Since @metalsmith/in-place uses the file extension to select the appropriate jstransformer, all the files that we want to render with nunjucks must have a .njk extension.
 
-## Install metalsmith and metalsmith-in-place:
+## Install metalsmith and @metalsmith/in-place:
 
 ```bash
-$ npm install metalsmith metalsmith-in-place
+$ npm install metalsmith @metalsmith/in-place
 ```
 
 ## Install appropriate jstransformers
@@ -16,7 +16,7 @@ $ npm install jstransformer-nunjucks
 
 ## Configure metalsmith
 
-We'll create a metalsmith.json configuration file and a file for metalsmith-in-place to process:
+We'll create a metalsmith.json configuration file and a file for @metalsmith/in-place to process:
 
 `./metalsmith.json`
 
@@ -25,7 +25,7 @@ We'll create a metalsmith.json configuration file and a file for metalsmith-in-p
   "source": "src",
   "destination": "build",
   "plugins": {
-    "metalsmith-in-place": true
+    "@metalsmith/in-place": true
   }
 }
 ```
@@ -45,7 +45,7 @@ title: This is a variable, defined in the file's frontmatter
 To build just run the metalsmith CLI (note that you'll need npm@5.2.0 or higher to use npx):
 
 ```bash
-$ npx metalsmith
+npx metalsmith
 ```
 
 Which will output the following file:
