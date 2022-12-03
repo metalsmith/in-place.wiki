@@ -1,9 +1,9 @@
-Since handlebars is quite a popular templating language, this example will show you how to render handlebars templating syntax in your source files. Make sure that the files that should be rendered as handlebars have a `.hbs` extension, since metalsmith-in-place uses the file extension to select the appropriate jstransformer.
+Since handlebars is quite a popular templating language, this example will show you how to render handlebars templating syntax in your source files. Make sure that the files that should be rendered as handlebars have a `.hbs` extension, since @metalsmith/in-place uses the file extension to select the appropriate jstransformer.
 
-## Install metalsmith and metalsmith-in-place:
+## Install metalsmith and @metalsmith/in-place:
 
 ```bash
-$ npm install metalsmith metalsmith-in-place
+$ npm install metalsmith @metalsmith/in-place
 ```
 
 ## Install jstransformer-handlebars
@@ -16,7 +16,7 @@ $ npm install jstransformer-handlebars
 
 ## Configure metalsmith
 
-We'll create a metalsmith.json configuration file and a file for metalsmith-in-place to process:
+We'll create a metalsmith.json configuration file and a file for @metalsmith/in-place to process:
 
 `./metalsmith.json`
 
@@ -25,7 +25,7 @@ We'll create a metalsmith.json configuration file and a file for metalsmith-in-p
   "source": "src",
   "destination": "build",
   "plugins": {
-    "metalsmith-in-place": true
+    { "@metalsmith/in-place": {} }
   }
 }
 ```
