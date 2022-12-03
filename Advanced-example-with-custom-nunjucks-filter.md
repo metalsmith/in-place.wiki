@@ -1,9 +1,9 @@
-You can use `metalsmith-in-place` with metalsmith's [javascript API](https://github.com/segmentio/metalsmith#api) or the [CLI](https://github.com/segmentio/metalsmith#cli). For this example we'll use the javascript API:
+You can use `@metalsmith/in-place` with metalsmith's [javascript API](https://metalsmith.io/api/) or the CLI. For this example we'll use the javascript API:
 
-## Install metalsmith and metalsmith-in-place:
+## Install metalsmith and @metalsmith/in-place:
 
 ```bash
-$ npm install metalsmith metalsmith-in-place
+$ npm install metalsmith @metalsmith/in-place
 ```
 
 ## Install appropriate jstransformers
@@ -16,13 +16,13 @@ $ npm install jstransformer-nunjucks
 
 ## Configure metalsmith
 
-We'll create a build script and a file for metalsmith-in-place to process:
+We'll create a build script and a file for @metalsmith/in-place to process:
 
 `./build.js`
 
 ```javascript
 const metalsmith = require('metalsmith');
-const inPlace = require('metalsmith-in-place');
+const inPlace = require('@metalsmith/in-place');
 
 const toUpper = text => text.toUpperCase();
 
