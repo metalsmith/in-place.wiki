@@ -1,9 +1,9 @@
-You can use `metalsmith-in-place` with metalsmith's [Javascript API](https://github.com/segmentio/metalsmith#api) or the [CLI](https://github.com/segmentio/metalsmith#cli). For this example we'll use the cli:
+You can use `@metalsmith/in-place` with metalsmith's [Javascript API](https://metalsmith.io/api/) or the CLI. For this example we'll use the CLI:
 
-## Install metalsmith and metalsmith-in-place:
+## Install metalsmith and @metalsmith/in-place:
 
 ```bash
-$ npm install metalsmith metalsmith-in-place
+npm install metalsmith @metalsmith/in-place
 ```
 
 ## Install appropriate jstransformers
@@ -11,12 +11,12 @@ $ npm install metalsmith metalsmith-in-place
 In this case we'll use markdown, so we'll also need to install `jstransformer-markdown`:
 
 ```bash
-$ npm install jstransformer-markdown
+npm install jstransformer-markdown
 ```
 
 ## Configure metalsmith
 
-We'll create a metalsmith.json configuration file and a file for metalsmith-in-place to process:
+We'll create a metalsmith.json configuration file and a file for @metalsmith/in-place to process:
 
 `./metalsmith.json`
 
@@ -24,9 +24,9 @@ We'll create a metalsmith.json configuration file and a file for metalsmith-in-p
 {
   "source": "src",
   "destination": "build",
-  "plugins": {
-    "metalsmith-in-place": true
-  }
+  "plugins": [
+    { "@metalsmith/in-place": { }}
+  ]
 }
 ```
 
